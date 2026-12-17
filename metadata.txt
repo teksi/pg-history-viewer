@@ -16,3 +16,8 @@ tags=history,audit,postgresql,log,replay
 homepage=https://github.com/teksi/pg-history-viewer
 tracker=https://github.com/teksi/pg-history-viewer/issues
 repository=https://github.com/teksi/pg-history-viewer
+
+[oslandia]
+funders=TEKSI,Oslandia
+screenshot=screenshot.png
+issue_to_be_funded=https://github.com/teksi/pg-history-viewer/issues?q=is%3Aissue+state%3Aopen+label%3Aenhancement
